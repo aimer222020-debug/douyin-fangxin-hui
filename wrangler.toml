@@ -2,4 +2,4 @@ name = "douyin-fangxin-hui"
 compatibility_date = "2026-12-24"
 
 [assets]
-directory = "."
+directory = "./web"
