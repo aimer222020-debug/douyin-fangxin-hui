@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f8fc" />
+    <title>归程 · 铁路出行助手</title>
+    <link rel="icon" href="/static/mark.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script type="module" src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar shell">
+        <a class="brand" href="/"
+          ><img src="/static/mark.svg" width="38" height="38" alt="" />归程<span>铁路出行助手</span></a
+        >
+        <div class="tools">
+          <span id="service" class="service">正在连接</span
+          ><button data-do="guide" class="link" id="guide">手机通知接入教程</button
+          ><button data-do="account" class="plain" id="account" hidden>账号设置</button>
+        </div>
+      </div>
+    </header>
+    <main class="shell" id="root"><div class="empty">正在连接本机服务…</div></main>
+    <footer class="shell">
+      <span>只提供查询与提醒，购票和支付请在 12306 完成</span
+      ><a href="https://www.12306.cn/" target="_blank" rel="noopener noreferrer">前往 12306 ↗</a>
+    </footer>
+    <dialog id="modal"><div id="dialog-body"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

@@ -1,5 +1,9 @@
-node_modules/
+data/
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+.idea/
+.pytest_cache/
+*.sqlite3*
+*.log
 .env
-.DS_Store
